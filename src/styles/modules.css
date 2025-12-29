@@ -1,0 +1,24 @@
+/* Additional component-specific styles used across the app modules */
+
+/* Forms and inputs */
+.form-control{ border-radius:8px; border:1px solid rgba(2,6,23,0.06); padding:8px 10px; }
+.form-control:focus{ outline:none; box-shadow: 0 6px 18px rgba(79,70,229,0.06); border-color: var(--primary); }
+
+/* Muted helper text */
+.text-muted{ color: var(--muted); }
+
+/* Headings */
+h4{ font-size:20px; margin:0; }
+.h6{ font-size:16px; }
+
+
+
+/* Small helpers */
+.inline-flex{ display:inline-flex; align-items:center; gap:8px; }
+
+/* Ensure save button stands out */
+.save-btn{ background: linear-gradient(90deg,var(--primary),var(--accent)); color:#fff; border:none; }
+
+/* Make drive list items simple and clean (no heavy card style) */
+.drive-item{ background: transparent; }
+.drive-item:hover{ background: rgba(79,70,229,0.02); transform: none; }
